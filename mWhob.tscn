@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bi660025q6ih6"]
+
+[ext_resource type="PackedScene" uid="uid://bb784xpv3ifj8" path="res://Mob.tscn" id="1_dij8x"]
+
+[node name="Mob" unique_id=1683524556 instance=ExtResource("1_dij8x")]
+
+[node name="AnimatedSprite2D" parent="." index="0"]
+animation = &"walk"
